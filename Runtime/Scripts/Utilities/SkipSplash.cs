@@ -1,10 +1,13 @@
-﻿namespace VoyageForge.Depot.Runtime.Utilities
+﻿using UnityEngine.Scripting;
+
+namespace VoyageForge.Depot.Runtime.Utilities
 {
 #if SKIP_SPLASH
 #if !UNITY_EDITOR
     using UnityEngine;
     using UnityEngine.Rendering;
 
+    [Preserve]
     public class SkipSplash
     {
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSplashScreen)]
